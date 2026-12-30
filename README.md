@@ -6,7 +6,7 @@ Design, modeling, implementation and experimental validation of a tricopter prot
 </p>
 
 <p align="center">
-  <a href="[YOUTUBE_URL](https://www.youtube.com/watch?v=v_Q-fB2W_t4)"><strong>Video demonstration</strong></a>
+  <a href="(https://www.youtube.com/watch?v=v_Q-fB2W_t4)"><strong>Video demonstration</strong></a>
 </p>
 
 ## Overview
