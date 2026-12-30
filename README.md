@@ -96,7 +96,7 @@ The prototype was tested on a FANUC industrial robotic arm using a custom mechan
 Recorded actuator commands were compared with controller outputs reconstructed in simulation using the measured states during imposed roll and pitch motion.
 
 <p align="center">
-  <img src="assets/Circular_tilt_1_controller_replay.png" width="750" alt="Recorded and reconstructed control signals for all three motors and the rear rotor tilt servo during the circular tilt test">
+  <img src="Results/Circular_tilt_1_controller_replay.png" width="750" alt="Recorded and reconstructed control signals for all three motors and the rear rotor tilt servo during the circular tilt test">
   <br>
   <em>Figure 6. Comparison of recorded and reconstructed actuator commands during the circular tilt experiment.</em>
 </p>
@@ -104,7 +104,7 @@ Recorded actuator commands were compared with controller outputs reconstructed i
 A yaw recovery experiment was also performed to evaluate the rotational response of the prototype. The measured response was compared with closed-loop and recorded-input simulations.
 
 <p align="center">
-  <img src="assets/Yaw_recovery_rotational_response.png" width="750" alt="Comparison of measured and simulated yaw rate and unwrapped yaw angle during the yaw recovery test">
+  <img src="Results/Yaw_recovery_rotational_response.png" width="750" alt="Comparison of measured and simulated yaw rate and unwrapped yaw angle during the yaw recovery test">
   <br>
   <em>Figure 7. Experimental and simulated rotational responses during the yaw recovery experiment.</em>
 </p>
